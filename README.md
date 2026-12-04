@@ -1,4 +1,4 @@
-Hi, I'm Yasmine! 👋
+Hi, I'm Yasmeen! 👋
 
 🎓 Computer Science & Artificial Intelligence Student
 
