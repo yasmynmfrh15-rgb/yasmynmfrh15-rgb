@@ -1,16 +1,43 @@
-## Hi there 👋
+Hi, I'm Yasmine! 👋
 
-<!--
-**yasmynmfrh15-rgb/yasmynmfrh15-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Artificial Intelligence Student
 
-Here are some ideas to get you started:
+I'm passionate about programming, software development, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently Learning
+
+- C++
+- Object-Oriented Programming (OOP)
+- Database Management Systems (DBMS)
+- SQL
+- System Analysis & Design (SAD)
+- Problem Solving
+- Artificial Intelligence
+
+🛠️ Technical Interests
+
+- Software Engineering
+- Database Design
+- System Analysis
+- Artificial Intelligence
+
+🚀 My Projects
+
+🏦 Bank Management System
+
+A banking application developed using C++ and OOP concepts.
+
+- Inheritance
+- Encapsulation
+- Polymorphism
+- Abstraction
+- Banking Operations
+
+🎯 Goals
+
+- Improve my programming skills.
+- Build practical projects.
+- Strengthen my problem-solving abilities.
+- Explore Software Engineering and AI.
+
+Thanks for visiting my profile! 😊
